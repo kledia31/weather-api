@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  weather:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENWEATHER_API_KEY
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+.idea/
+
+# Local data storage
+data/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# SQLite database
+logs.db
